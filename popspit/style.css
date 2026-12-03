@@ -1,0 +1,12 @@
+:root { --bg: #F4ECDF; --card: #FCF7F0; --text: #2A1F1A; --ember: #B9471A; }
+@media (prefers-color-scheme: dark) { :root { --bg: #171210; --card: #261E1A; --text: #F4E9D8; --ember: #E8692E; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.55 -apple-system, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+.logo { display: block; width: 100%; max-width: 240px; height: auto; margin: 0 auto 16px; }
+h1 { font: 800 30px/1.2 Georgia, "Times New Roman", serif; text-align: center; margin: 0 0 4px; }
+.sub { text-align: center; margin: 0 0 24px; }
+section { background: var(--card); border-radius: 16px; padding: 4px 18px; margin: 0 0 14px; }
+h2 { font: 700 21px/1.3 Georgia, "Times New Roman", serif; color: var(--ember); }
+a { color: inherit; }
+footer { text-align: center; font-size: 15px; margin-top: 28px; }
