@@ -1,0 +1,14 @@
+:root { --bg: #0E1013; --card: #181B20; --text: #F4F6F8; --muted: #A3AAB4; --accent: #C8FF2E; --line: #262B32; }
+@media (prefers-color-scheme: light) { :root { --bg: #F4F6F8; --card: #FFFFFF; --text: #0E1013; --muted: #555C66; --accent: #4E6B00; --line: #DDE1E6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+.ribbon { height: 6px; background: #C8FF2E; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 22px 60px; }
+.logo { display: block; width: 160px; max-width: 45%; height: auto; margin: 6px 0 18px; border-radius: 36px; }
+h1 { font: 800 2.4rem/1.1 ui-rounded, -apple-system, system-ui, sans-serif; letter-spacing: -0.02em; margin: 0.2em 0; }
+h2 { font: 800 1.2rem/1.3 ui-rounded, -apple-system, system-ui, sans-serif; margin: 0 0 0.4em; color: var(--accent); }
+.sub { color: var(--muted); margin-top: 0; font-weight: 600; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 22px; margin: 16px 0; }
+ul { padding-left: 1.2em; margin: 0.4em 0; }
+a { color: var(--accent); }
+footer { color: var(--muted); font-size: 0.9rem; margin-top: 28px; }
